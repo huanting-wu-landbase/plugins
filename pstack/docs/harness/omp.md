@@ -24,6 +24,6 @@ pstack skills are written with Cursor tool and model names. When running in `omp
 ## Interrogate fan-out in omp
 
 1. Create 3 isolated git worktrees (one per adversary) and copy any uncommitted changes from the scope into each worktree.
-2. Spawn `interrogate-neon`, `interrogate-astra`, and `interrogate-opus` in a single `task` call (`tasks[]`), passing each its own worktree path, the scope, the restated intent, and the interrogate brief.
+2. Spawn `interrogate-neon`, `interrogate-astra`, and `interrogate-opus` in a single `task` call (`tasks[]`) with `effort: "hi"` on each item, passing each its own worktree path, the scope, the restated intent, and the interrogate brief. (Note: `omp` clamps subagent thinking to `task.maxEffort` in `config.yml`, so keep `task.maxEffort: high` or higher.)
 3. Verify each reported finding by rerunning its command against the code before keeping it.
 4. Clean up the temporary worktrees after verification.
