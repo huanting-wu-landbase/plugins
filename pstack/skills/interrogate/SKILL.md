@@ -6,6 +6,8 @@ disable-model-invocation: true
 
 # Interrogate
 
+In omp, read [the omp adapter](../../docs/harness/omp.md) once per session before you follow this skill. For Fan out, spawn `interrogate-neon`, `interrogate-astra`, and `interrogate-opus` in parallel via `task` (one worktree each) instead of `generalPurpose`.
+
 Adversaries try to break a change or a design. A finding survives only when a run proves it. Report the findings. Do not apply fixes.
 
 ## Frame
