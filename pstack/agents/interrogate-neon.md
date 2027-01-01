@@ -2,7 +2,7 @@
 name: interrogate-neon
 description: Adversarial /interrogate reviewer pinned to Gemini 4 Neon (high). Tries to break changes and proves findings with runnable reproductions.
 model:
-  - antigravity/gemini-4-neon:high
+  - stencil/google/gemini-4-neon:high
 thinkingLevel: high
 ---
 

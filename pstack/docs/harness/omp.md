@@ -17,7 +17,7 @@ pstack skills are written with Cursor tool and model names. When running in `omp
 
 | pstack role | omp `task` agent(s) | Configured model |
 | --- | --- | --- |
-| `interrogate` reviewers (3-way panel) | `interrogate-neon`, `interrogate-astra`, `interrogate-deepseek` | `antigravity/gemini-4-neon:high`, `openai-codex/gpt-6.3-astra:high`, `stencil/deepseek/deepseek-v4.1-flash:high` |
+| `interrogate` reviewers (3-way panel) | `interrogate-neon`, `interrogate-astra`, `interrogate-deepseek` | `stencil/google/gemini-4-neon:high`, `openai-codex/gpt-6.3-astra:high`, `stencil/deepseek/deepseek-v4.1-flash:high` |
 | `generalPurpose` | Omit `agent` (uses default `task`) | Inherits parent model |
 | `poteto-agent`, `comment-sicko` | Same name | Agent frontmatter |
 
